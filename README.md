@@ -39,15 +39,15 @@ Mathesis aggregates paper targets and existing shared requests in one task pool 
 
 ## Reading and materials
 
-[Paper site](https://papers.trureturing.org/tebni355257-logcoef/) · [Frozen PDF](paper.pdf) · [Citation](CITATION.cff)
+[Paper site](https://papers.trureturing.org/10.5281-zenodo.24406608-sharp-quotients-and-column-polynomials-alternative-proofs-for-oeis-a355257/) · [Frozen PDF](paper.pdf) · [Citation](CITATION.cff)
 
-[中文阅读](https://papers.trureturing.org/tebni355257-logcoef/tebni355257-logcoef/zh/) · [Read in English](https://papers.trureturing.org/tebni355257-logcoef/tebni355257-logcoef/en/)
+[中文阅读](https://papers.trureturing.org/10.5281-zenodo.24406608-sharp-quotients-and-column-polynomials-alternative-proofs-for-oeis-a355257/tebni355257-logcoef/zh/) · [Read in English](https://papers.trureturing.org/10.5281-zenodo.24406608-sharp-quotients-and-column-polynomials-alternative-proofs-for-oeis-a355257/tebni355257-logcoef/en/)
 
 [Proof contributions · 证明贡献](docs/layer-mathesis/CONTRIBUTE.md) · [Mathesis task pool · 总任务榜](https://mathesis-omega-research.apps.chrono-ai.fun/formalizations?view=list)
 
-[Slides](https://papers.trureturing.org/tebni355257-logcoef/tebni355257-logcoef/slides/) ([sources](books/tebni355257-logcoef/slides/)) · [Videos](https://papers.trureturing.org/tebni355257-logcoef/tebni355257-logcoef/films/) ([sources](books/tebni355257-logcoef/films/))
+[Slides](https://papers.trureturing.org/10.5281-zenodo.24406608-sharp-quotients-and-column-polynomials-alternative-proofs-for-oeis-a355257/tebni355257-logcoef/slides/) ([sources](books/tebni355257-logcoef/slides/)) · [Videos](https://papers.trureturing.org/10.5281-zenodo.24406608-sharp-quotients-and-column-polynomials-alternative-proofs-for-oeis-a355257/tebni355257-logcoef/films/) ([sources](books/tebni355257-logcoef/films/))
 
-These are publication routes; available built materials are inventoried in [mathesis-materials.json](https://papers.trureturing.org/tebni355257-logcoef/mathesis-materials.json).
+These are publication routes; available built materials are inventoried in [mathesis-materials.json](https://papers.trureturing.org/10.5281-zenodo.24406608-sharp-quotients-and-column-polynomials-alternative-proofs-for-oeis-a355257/mathesis-materials.json).
 
 ## Book and formalization
 
